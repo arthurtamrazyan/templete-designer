@@ -1,3 +1,4 @@
+import Services from "./Services";
 import Showcase from "./Showcase";
 
 export default function Main() {
@@ -7,6 +8,7 @@ export default function Main() {
             <h1>Interior Design</h1>
 
             <Showcase />
+            <Services />
         </div>
     )
 }
