@@ -1,0 +1,51 @@
+.designers {
+    margin-bottom: 100px;
+}
+
+.designers h4{
+    font-size: 55px;
+    font-weight: 400;
+    margin-top: 50px;
+    color: rgb(189, 49, 49);
+}
+
+.designers p {
+    font-size: 17px;
+    font-weight: 400;
+    color: rgb(66, 65, 65);
+    margin-top: 25px;
+}
+
+
+.designers > h3 {
+    margin: 15px 0;
+    font-size: 18px;
+}
+
+.designers > .profile {
+    display: flex;
+    gap: 15px;
+}
+
+.designers img {
+    width: 100%;
+}
+
+.designers .info {
+    padding: 20px 20px;
+    background-color: rgba(192, 192, 192, 0.315);
+}
+
+.designers .info > h1 {
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+.designers .info > span {
+    color: rgba(0, 0, 0, 0.479);
+}
+
+.designers .info > p {
+    color: black;
+}
