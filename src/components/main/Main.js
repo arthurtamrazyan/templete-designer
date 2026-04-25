@@ -15,7 +15,7 @@ export default function Main() {
             <Designers />
             <Packages />
             <Contact />
-            
+
         </div>
     )
 }
