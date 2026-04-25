@@ -1,3 +1,4 @@
+import Contact from "./Contact";
 import Designers from "./Designers";
 import Packages from "./Packages";
 import Services from "./Services";
@@ -13,6 +14,7 @@ export default function Main() {
             <Services />
             <Designers />
             <Packages />
+            <Contact />
             
         </div>
     )
