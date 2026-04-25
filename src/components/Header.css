@@ -6,6 +6,15 @@
     padding-left: 15px;
     position: fixed;
     background-color: rgb(189, 49, 49);
+    z-index: 10;
+}
+
+.header > .menu-btn {
+    display: none;
+}
+
+.menu-btn:hover {
+    cursor: pointer;
 }
 
 .header .company-name {
@@ -15,7 +24,7 @@
     color: white;
 }
 
-.header .menu {
+.header .menu-desktop {
     height: 300px;
     font-size: 22px;
     margin-top: 50px;
@@ -26,11 +35,39 @@
     color: white;
 }
 
-.header .menu > div {
+.header .menu-desktop > div {
     padding: 7px 20px;
 }
 
-.header .menu > div:hover {
+.header .menu-desktop > div:hover {
+    cursor: pointer;
     color: black;
     background-color: white;
+}
+
+
+.menu-mobile {
+    position: absolute;
+    top: 70px;
+    left: 60px;
+    width: 250px;
+    height: 350px;
+    font-size: 20px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    background-color: rgb(189, 49, 49);
+    z-index: 10;
+}
+
+.menu-mobile :hover {
+    cursor: pointer;
+    color: black;
+    background-color: white;
+}
+
+.menu-mobile > div {
+    padding: 10px;
 }

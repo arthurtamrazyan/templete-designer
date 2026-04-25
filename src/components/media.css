@@ -1,0 +1,125 @@
+@media screen and (max-width: 1855px) {
+    .menu-mobile {
+        display: none !important;
+    }
+
+    .menu-mobile {
+        display: none !important;
+    }
+}
+
+@media screen and (max-width: 1390px) {
+    .header h2 {
+        font-size: 25px;
+    }
+}
+
+@media screen and (max-width: 1040px) {
+    .header .company-name {
+        padding: 25px 0px !important;
+    }
+
+    .header .menu-desktop > div {
+        padding: 7px 0px !important;
+    }
+
+    
+}
+
+@media screen and (max-width: 950px) {
+    .header {
+        width: 100% !important;
+        height: 70px !important;
+        display: flex;
+        align-items: center;
+    }
+
+    .header > .menu-btn {
+        display: block !important;
+        margin-left: 45px;
+        margin-right: 50px;
+        font-size: 38px;
+        color: white;
+    }
+
+    .menu-desktop {
+        display: none !important;
+    }
+
+    .header .company-name {
+        margin: 0 !important;
+    }
+
+    .main {
+        width: 100%;
+    }
+
+    .main > h1 {
+        margin-top: 70px;
+    }
+
+    .menu-mobile {
+        display: block !important;
+    }
+}
+
+@media screen and (max-width: 632px) {
+    .main > h1 {
+        font-size: 70px;
+    }
+
+    .designers > .profile {
+        flex-direction: column;
+    }
+
+    .bundle {
+        flex-direction: column;
+        gap: 30px !important;
+    }
+
+    .bundle .basic,
+    .bundle .pro {
+        width: 100% !important;
+    }
+}
+
+@media screen and (max-width: 562px) {
+    .main > h1 {
+        font-size: 60px;
+    }
+
+    h4 {
+        font-size: 35px !important;
+    }
+
+    #red-line {
+        width: 50px;
+        height: 5px;
+        margin: 10px 0;
+    }
+}
+
+@media screen and (max-width: 544px) {
+    .main {
+        padding: 0 10px;
+    }
+}
+
+@media screen and (max-width: 502px) {
+    .main > h1 {
+        font-size: 55px;
+    }
+}
+
+@media screen and (max-width: 460px) {
+    .images .one-section,
+    .images .two-section,
+    .images .thre-section {
+
+        flex-direction: column;
+    }
+
+    .images > div > img {
+        width: 100% !important;
+    }
+}

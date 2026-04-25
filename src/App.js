@@ -1,9 +1,11 @@
 import './App.css';
+import "./components/media.css"
 import Footer from './components/Footer';
 import Header from './components/Header';
 import Main from './components/main/Main';
 
 function App() {
+
   return (
     <div className="App">
       <Header />
