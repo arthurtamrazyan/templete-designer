@@ -1,0 +1,82 @@
+.packages h4{
+    font-size: 55px;
+    font-weight: 400;
+    color: rgb(189, 49, 49);
+}
+
+.packages p {
+    font-size: 17px;
+    font-weight: 400;
+    color: rgb(66, 65, 65);
+    margin-top: 25px;
+}
+
+.bundle {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 100px;
+}
+
+.bundle .basic,
+.bundle .pro {
+
+    width: 50%;
+    text-align: center;
+    box-shadow: 0 0 10px silver;
+}
+
+#hedBasic {
+    color: white;
+    font-size: 25px;
+    padding: 35px 0;
+    background-color: rgb(110, 110, 110);
+}
+
+#hedPro {
+    color: white;
+    font-size: 25px;
+    padding: 35px 0;
+    background-color: rgb(189, 49, 49);
+}
+
+.bundle .basic > div,
+.bundle .pro > div {
+
+    padding: 20px 0;
+    font-size: 18px;
+    border-bottom: solid 1px rgb(228, 227, 227);
+    background-color: rgba(216, 214, 214, 0.24);
+}
+
+#price {
+    font-size: 35px;
+
+    > span {
+        font-size: 18px;
+        color: rgb(124, 123, 123);
+    }
+}
+
+.btnBasic > button {
+    font-size: 17px;
+    padding: 12px 30px;
+    border: none;
+    background-color: white;
+}
+
+.btnPro > button {
+    font-size: 17px;
+    padding: 12px 30px;
+    border: none;
+    color: white;
+    background-color: rgb(189, 49, 49);   
+}
+
+.btnBasic > button:hover,
+.btnPro > button:hover {
+    cursor: pointer;
+    color: white;
+    background-color: black;
+}

@@ -1,12 +1,6 @@
 import "./Designers.css";
 
 export default function Designers() {
-    
-    const fotoInfo = [
-        "https://www.w3schools.com/w3images/team2.jpg",
-        "https://www.w3schools.com/w3images/team1.jpg",
-        "https://www.w3schools.com/w3images/team3.jpg"
-    ];
 
     return (
         <div className="designers">

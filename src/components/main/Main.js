@@ -1,4 +1,5 @@
 import Designers from "./Designers";
+import Packages from "./Packages";
 import Services from "./Services";
 import Showcase from "./Showcase";
 
@@ -11,6 +12,7 @@ export default function Main() {
             <Showcase />
             <Services />
             <Designers />
+            <Packages />
             
         </div>
     )
